@@ -1,21 +1,17 @@
 {
   "name": "AetherGrid",
   "symbol": "AG7D",
-  "description": "AetherGrid (AG7D) is a digital token project built on the Solana blockchain, focused on blockchain innovation, decentralized technology, and next-generation digital ecosystems.",
-  "image": "https://raw.githubusercontent.com/dafallh85/AetherGrid-AG7D/main/AG7D_LOGO.png",
+  "description": "AetherGrid (AG7D) is a Solana-based token project built on Solana Mainnet.",
+  "image": "https://raw.githubusercontent.com/dafallh85/AetherGrid-AG7D/main/AG7D.LOOGO.png",
   "external_url": "https://github.com/dafallh85/AetherGrid-AG7D",
   "attributes": [
-    {
-      "trait_type": "Blockchain",
-      "value": "Solana"
-    },
     {
       "trait_type": "Network",
       "value": "Solana Mainnet"
     },
     {
-      "trait_type": "Token Standard",
-      "value": "SPL Token"
+      "trait_type": "Mint Address",
+      "value": "BzZoTkfCck7GXx9hQEuUNwzvh4mTR234KWEfxuFVkoua"
     },
     {
       "trait_type": "Supply",
@@ -30,7 +26,7 @@
     "category": "image",
     "files": [
       {
-        "uri": "https://raw.githubusercontent.com/dafallh85/AetherGrid-AG7D/main/AG7D_LOGO.png",
+        "uri": "https://raw.githubusercontent.com/dafallh85/AetherGrid-AG7D/main/AG7D.LOOGO.png",
         "type": "image/png"
       }
     ]
@@ -39,7 +35,7 @@
     "name": "AetherGrid",
     "symbol": "AG7D",
     "network": "Solana Mainnet",
-    "mint_address": "BzZoTkfCck7GXX9hQEuUNwzvh4mTR234KWEfxuFVkoua",
+    "mint_address": "BzZoTkfCck7GXx9hQEuUNwzvh4mTR234KWEfxuFVkoua",
     "total_supply": "1000000000",
     "decimals": 9,
     "repository": "https://github.com/dafallh85/AetherGrid-AG7D"
