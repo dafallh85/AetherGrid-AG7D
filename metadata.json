@@ -1,43 +1,49 @@
 {
   "name": "AetherGrid",
   "symbol": "AG7D",
-  "description": "AetherGrid (AG7D) is a Solana-based token project built on Solana Mainnet.",
+  "description": "AetherGrid (AG7D) is a Solana-based digital token project built on the Solana blockchain, focused on blockchain innovation, decentralized technology, and next-generation digital ecosystems.",
   "image": "https://raw.githubusercontent.com/dafallh85/AetherGrid-AG7D/main/AG7D.LOOGO.png",
-  "external_url": "https://github.com/dafallh85/AetherGrid-AG7D",
+  "external_url": "https://aethergrid7.sbs/",
+  "seller_fee_basis_points": 0,
   "attributes": [
     {
       "trait_type": "Network",
-      "value": "Solana Mainnet"
+      "value": "Solana"
     },
     {
-      "trait_type": "Mint Address",
-      "value": "BzZoTkfCck7GXx9hQEuUNwzvh4mTR234KWEfxuFVkoua"
+      "trait_type": "Token Standard",
+      "value": "SPL Token"
     },
     {
-      "trait_type": "Supply",
+      "trait_type": "Total Supply",
       "value": "1000000000"
     },
     {
       "trait_type": "Decimals",
       "value": "9"
+    },
+    {
+      "trait_type": "Project Category",
+      "value": "Blockchain Innovation and Decentralized Technology"
     }
   ],
   "properties": {
-    "category": "image",
     "files": [
       {
         "uri": "https://raw.githubusercontent.com/dafallh85/AetherGrid-AG7D/main/AG7D.LOOGO.png",
         "type": "image/png"
       }
-    ]
+    ],
+    "category": "image"
   },
-  "project": {
-    "name": "AetherGrid",
-    "symbol": "AG7D",
-    "network": "Solana Mainnet",
-    "mint_address": "BzZoTkfCck7GXx9hQEuUNwzvh4mTR234KWEfxuFVkoua",
-    "total_supply": "1000000000",
-    "decimals": 9,
-    "repository": "https://github.com/dafallh85/AetherGrid-AG7D"
-  }
+  "website": "https://aethergrid7.sbs/",
+  "email": "ag7d@aethergrid7.sbs",
+  "github": "https://github.com/dafallh85/AetherGrid-AG7D",
+  "twitter": "https://x.com/aethergridag7d",
+  "telegram": "https://t.me/+fd_rfmllAwowZDQ0",
+  "network": "Solana",
+  "token_standard": "SPL Token",
+  "total_supply": 1000000000,
+  "decimals": 9,
+  "mint_address": "BzZoTkfCck7GXx9hQEuUNwzvh4mTR234KWEfxuFVkoua"
 }
